@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gallery | My Website</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="top-bar">
+    <a class="site-title" href="index.html">My Website</a>
+    <button class="menu-button" id="menu-button" aria-expanded="false">☰ Menu</button>
+    <nav class="top-nav" id="top-nav" aria-label="Main navigation">
+      <a href="index.html">Home</a><a href="about.html">About Me</a>
+      <a href="hobbies.html">Hobbies</a><a href="interests.html">Interests</a>
+      <a href="blog.html">Blog</a><a href="skills.html">Skills</a>
+      <a href="gallery.html" aria-current="page">Gallery</a><a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <div class="page-layout">
+    <aside class="sidebar"><h2>My pictures</h2><p>Photos or projects I want to share.</p></aside>
+    <main class="content">
+<img class="gallery-image" src="images/my-picture.jpg" alt="Describe what is in your picture">
+<img class="gallery-image" src="images/my-picture.jpg" alt="Describe what is in your picture">
+<img class="gallery-image" src="images/my-picture.jpg" alt="Describe what is in your picture">
+<img class="gallery-image" src="images/my-picture.jpg" alt="Describe what is in your picture">
+      <img class="gallery-image" src="images/my-picture.jpg" alt="Describe what is in your picture">
+    </main>
+  </div>
+
+  <footer class="footer"><p>© 2026 [Your Name]</p></footer>
+</body>
+</html>
