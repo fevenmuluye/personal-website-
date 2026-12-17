@@ -1,7 +1,5 @@
 
-/* =========================
-   GENERAL SETTINGS
-========================= */
+
 
 * {
     margin: 0;
@@ -16,9 +14,7 @@ body {
     line-height: 1.7;
 }
 
-/* =========================
-   TOP BAR
-========================= */
+
 
 .topBar {
     height: 65px;
@@ -57,9 +53,7 @@ body {
     color: #D5DFD0;
 }
 
-/* =========================
-   LEFT SIDEBAR
-========================= */
+
 
 .leftBar {
     width: 220px;
@@ -100,9 +94,7 @@ body {
     color: #FFFFFF;
 }
 
-/* =========================
-   MAIN CONTENT
-========================= */
+
 
 .content {
     margin-left: 220px;
@@ -116,9 +108,8 @@ body {
     margin-bottom: 20px;
 }
 
-/* =========================
-   SECTIONS
-========================= */
+
+
 
 .section {
     background-color: #FFFFFF;
@@ -137,9 +128,7 @@ body {
     color: #343B34;
 }
 
-/* =========================
-   HOME PAGE
-========================= */
+
 
 .welcome {
     display: flex;
@@ -178,11 +167,6 @@ body {
     border-radius: 14px;
     border: 4px solid #FFFFFF;
 }
-
-/* =========================
-   CARDS
-========================= */
-
 .cards {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
@@ -211,9 +195,7 @@ body {
     box-shadow: 0 7px 18px rgba(52, 67, 50, 0.10);
 }
 
-/* =========================
-   GALLERY
-========================= */
+
 
 .gallery {
     display: grid;
@@ -233,9 +215,7 @@ body {
     transform: scale(1.03);
 }
 
-/* =========================
-   CONTACT FORM
-========================= */
+
 
 .contact-form {
     max-width: 600px;
@@ -271,9 +251,7 @@ body {
     resize: vertical;
 }
 
-/* =========================
-   BUTTONS
-========================= */
+
 
 .button {
     display: inline-block;
@@ -293,9 +271,7 @@ body {
     transform: translateY(-2px);
 }
 
-/* =========================
-   LINKS
-========================= */
+
 
 a {
     transition: 0.3s;
@@ -309,9 +285,7 @@ a {
     color: #82947C;
 }
 
-/* =========================
-   FOOTER
-========================= */
+
 
 .footer {
     margin-left: 220px;
@@ -320,10 +294,6 @@ a {
     text-align: center;
     padding: 20px;
 }
-
-/* =========================
-   RESPONSIVE DESIGN
-========================= */
 
 @media (max-width: 700px) {
 
