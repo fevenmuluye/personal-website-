@@ -1,80 +1,62 @@
-
-/* Basic settings */
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
-
 body {
     font-family: Arial, sans-serif;
     background-color: #F5F6F0;
     color: #3F4940;
     line-height: 1.6;
 }
-
-/* Top bar */
 .topBar {
     height: 65px;
     width: 100%;
     background-color: #536B59;
     padding: 0 30px;
-
     display: flex;
     align-items: center;
     justify-content: space-between;
-
     position: fixed;
     top: 0;
     left: 0;
 }
-
 .logo {
     color: white;
     font-size: 23px;
     font-weight: bold;
 }
-
 .topBar ul {
     display: flex;
     gap: 25px;
     list-style: none;
 }
-
 .topBar a {
     color: white;
     text-decoration: none;
 }
-
 .topBar a:hover {
     color: #DCE8D9;
 }
-
-/* Sidebar */
 .leftBar {
     width: 220px;
     height: calc(100vh - 65px);
     background-color: #E2E9DF;
     padding: 25px 15px;
-
     position: fixed;
     top: 65px;
     left: 0;
 }
-
 .leftBar h3 {
     color: #536B59;
     margin-bottom: 20px;
 }
-
 .leftBar ul {
     list-style: none;
 }
-
 .leftBar li {
     margin-bottom: 12px;
 }
-
 .leftBar a {
     display: block;
     padding: 10px;
@@ -82,122 +64,95 @@ body {
     text-decoration: none;
     border-radius: 6px;
 }
-
 .leftBar a:hover {
     background-color: #536B59;
     color: white;
 }
-
-/* Page content */
 .content {
     margin-left: 220px;
     padding: 100px 35px 30px;
     min-height: 100vh;
 }
-
 .page-title {
     color: #536B59;
     font-size: 30px;
     margin-bottom: 20px;
 }
-
-/* Content sections */
 .section {
     background-color: white;
     padding: 25px;
     margin-bottom: 25px;
     border-radius: 12px;
 }
-
 .section h2 {
     color: #536B59;
     margin-bottom: 12px;
 }
-
-/* Home page */
 .welcome {
     background-color: #E7EDE3;
     padding: 30px;
     margin-bottom: 25px;
     border-radius: 12px;
-
     display: flex;
     align-items: center;
     justify-content: space-between;
     gap: 25px;
 }
-
 .intro {
     flex: 1;
 }
-
 .intro h1 {
     color: #536B59;
     font-size: 34px;
     margin-bottom: 12px;
 }
-
 .intro h2 {
     color: #829781;
     margin-bottom: 10px;
 }
-
 .profile {
     width: 220px;
     height: 250px;
     object-fit: cover;
     border-radius: 12px;
 }
-
-/* Cards */
 .cards {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
     gap: 20px;
 }
-
 .card {
     background-color: #E7EDE3;
     padding: 20px;
     border-radius: 10px;
 }
-
 .card h3 {
     color: #536B59;
     margin-bottom: 10px;
 }
-
 .card:nth-child(even) {
     background-color: #F0EDE5;
 }
-
-/* Gallery */
 .gallery {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
     gap: 20px;
 }
-
 .gallery img {
     width: 100%;
     height: 260px;
     object-fit: cover;
     border-radius: 10px;
 }
-
-/* Contact page */
 .contact-form {
     max-width: 600px;
 }
-
 .contact-form label {
     display: block;
     margin-top: 12px;
     color: #536B59;
 }
-
-.contact-form input,
-.contact-form textarea {
+.contact-form input,.contact-form textarea {
     width: 100%;
     padding: 12px;
     margin-top: 5px;
@@ -206,12 +161,9 @@ body {
     background-color: #FAFBF8;
     font-size: 15px;
 }
-
 .contact-form textarea {
     height: 130px;
 }
-
-/* Buttons */
 .button {
     display: inline-block;
     padding: 12px 25px;
@@ -223,12 +175,9 @@ body {
     text-decoration: none;
     cursor: pointer;
 }
-
 .button:hover {
     background-color: #536B59;
 }
-
-/* Footer */
 .footer {
     margin-left: 220px;
     padding: 18px;
@@ -236,45 +185,34 @@ body {
     color: white;
     text-align: center;
 }
-
-/* Small screens */
 @media (max-width: 700px) {
-
     .topBar {
         padding: 0 10px;
     }
-
     .topBar ul {
         gap: 10px;
     }
-
     .topBar a {
         font-size: 12px;
     }
-
     .leftBar {
         width: 150px;
     }
-
     .content {
         margin-left: 150px;
         padding: 90px 15px 25px;
     }
-
     .footer {
         margin-left: 150px;
     }
-
     .welcome {
         flex-direction: column-reverse;
         text-align: center;
     }
-
     .cards,
     .gallery {
         grid-template-columns: 1fr;
     }
-
     .profile {
         width: 180px;
         height: 200px;
